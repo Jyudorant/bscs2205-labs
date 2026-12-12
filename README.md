@@ -16,3 +16,6 @@ Manaysay Clive E. | BSCS-DS 9405-AY226
 - **Finding:** Sandwiches have the highest total leftover (48) and waste rate (56.0% on Friday and 40.0% on Monday), with overall leftovers higher on Fridays than Mondays.
 - **Limits:** The sample is small (10 rows across five items) and only covers Mondays and Fridays.
 - **AI use:** was used to simplify and make explanations easier, also helped me understand the code.
+
+- <img width="1072" height="345" alt="image" src="https://github.com/user-attachments/assets/a9a9d109-22f7-4635-9883-c88a95500bc7" />
+
